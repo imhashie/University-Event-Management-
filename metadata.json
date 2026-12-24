@@ -1,0 +1,6 @@
+{
+  "name": "IQRA EVENTS",
+  "description": "Iqra University Event Registration Portal — discover upcoming university seminars, workshops, and campus activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
